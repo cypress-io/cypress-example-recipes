@@ -112,4 +112,4 @@ To edit messages from a real socket.io server instead, use a `ws` handler on the
 - **MSW does not need a service worker here.** [msw.js](cypress/support/msw.js) hides `navigator` from MSW so it mocks `fetch` and `XMLHttpRequest` inside the page, so your app does not have to serve `mockServiceWorker.js`.
 - **This recipe covers end-to-end tests.** In component testing, the component and the spec share one window, so start MSW once in the component support file, before any component module loads, and add handlers with `worker.use()`. Some clients, like socket.io and `graphql-ws`, save `WebSocket` when they are imported, so starting MSW later misses them.
 
-This recipe runs in Chrome in CI, because Electron sometimes leaves a real WebSocket connecting forever when it runs under Cypress, with or without MSW.
+This recipe sets `defaultBrowser: 'chrome'` in [cypress.config.js](cypress.config.js). Electron is deprecated in Cypress 16, and under Cypress it sometimes leaves a real WebSocket connecting forever, with or without MSW.

@@ -500,9 +500,6 @@ all_jobs: &all_jobs
   - stubbing-spying__websockets-msw:
       requires:
         - build
-      # Electron sometimes leaves a real WebSocket stuck connecting under
-      # Cypress, with or without MSW, so this recipe runs in Chrome.
-      test-command: npm run cypress:run:chrome
   - stubbing-spying__window-print:
       requires:
         - build

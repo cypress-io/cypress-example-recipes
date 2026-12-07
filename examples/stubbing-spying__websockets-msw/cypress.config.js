@@ -6,6 +6,7 @@ const { defineConfig } = require('cypress')
 const mswBundle = path.join(path.dirname(require.resolve('msw/package.json')), 'lib', 'iife', 'index.js')
 
 module.exports = defineConfig({
+  defaultBrowser: 'chrome',
   fixturesFolder: false,
   e2e: {
     baseUrl: 'http://localhost:7090',
