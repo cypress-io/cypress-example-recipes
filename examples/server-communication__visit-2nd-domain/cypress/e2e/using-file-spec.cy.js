@@ -24,6 +24,6 @@ describe('Two domains using file', () => {
     })
 
     // confirm the GitHub page loads
-    cy.contains('[data-hovercard-type=organization]', 'cypress-io').should('be.visible')
+    cy.contains('a[href="/cypress-io"]', 'cypress-io').should('be.visible')
   })
 })
