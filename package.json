@@ -62,10 +62,12 @@
     "reselect": "4.0.0",
     "rootpath": "0.1.2",
     "serve": "11.2.0",
+    "socket.io": "4.8.4",
     "todomvc-app-css": "2.3.0",
     "vue": "2.6.10",
     "vue-router": "3.0.6",
-    "vuex": "3.1.1"
+    "vuex": "3.1.1",
+    "ws": "8.23.1"
   },
   "devDependencies": {
     "@babel/core": "7.22.11",
@@ -117,6 +119,7 @@
     "json-server-reset": "1.0.0",
     "lazy-ass": "1.6.0",
     "lint-staged": "9.5.0",
+    "msw": "3.0.9",
     "neat-csv": "5.1.0",
     "node-ipc": "9.1.1",
     "nodemon": "1.18.11",

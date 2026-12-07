@@ -256,6 +256,8 @@ jobs:
     <<: *defaults
   stubbing-spying__intercept:
     <<: *defaults
+  stubbing-spying__websockets-msw:
+    <<: *defaults
   stubbing-spying__window-print:
     <<: *defaults
   stubbing-spying__google-analytics:
@@ -495,6 +497,12 @@ all_jobs: &all_jobs
   - stubbing-spying__intercept:
       requires:
         - build
+  - stubbing-spying__websockets-msw:
+      requires:
+        - build
+      # Electron sometimes leaves a real WebSocket stuck connecting under
+      # Cypress, with or without MSW, so this recipe runs in Chrome.
+      test-command: npm run cypress:run:chrome
   - stubbing-spying__window-print:
       requires:
         - build
@@ -653,6 +661,7 @@ all_jobs: &all_jobs
         - stubbing-spying__functions
         - stubbing-spying__window-fetch
         - stubbing-spying__intercept
+        - stubbing-spying__websockets-msw
         - stubbing-spying__window-print
         - stubbing-spying__google-analytics
         - stubbing-spying__navigator

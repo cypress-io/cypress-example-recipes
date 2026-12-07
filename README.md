@@ -94,6 +94,7 @@ Recipe | Description
 Recipe | Description
 --- | ---
 [Stubbing using `cy.intercept`](./examples/stubbing-spying__intercept) | Control network using `cy.intercept` API
+[Mocking WebSockets with MSW](./examples/stubbing-spying__websockets-msw) | Mock, observe and pass through WebSocket and socket.io traffic with [Mock Service Worker](https://mswjs.io)
 
 ## JS-level stubbing and spying
 
