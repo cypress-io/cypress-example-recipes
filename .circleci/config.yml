@@ -500,6 +500,8 @@ all_jobs: &all_jobs
   - stubbing-spying__websockets-msw:
       requires:
         - build
+      # Runs the component tests too, after the default end-to-end run.
+      test-command: node ../../test-repeat -n 1 --group $CIRCLE_JOB && npm run cypress:run:component
   - stubbing-spying__window-print:
       requires:
         - build
