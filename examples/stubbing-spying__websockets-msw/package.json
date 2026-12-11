@@ -1,0 +1,22 @@
+{
+  "name": "stubbing-spying__websockets-msw",
+  "version": "1.0.0",
+  "description": "Mock WebSockets with Mock Service Worker",
+  "private": true,
+  "scripts": {
+    "cypress:open": "../../node_modules/.bin/cypress open",
+    "cypress:run": "../../node_modules/.bin/cypress run",
+    "cypress:run:chrome": "../../node_modules/.bin/cypress run --browser chrome",
+    "cypress:run:component": "../../node_modules/.bin/cypress run --component",
+    "cypress:run:component:chrome": "../../node_modules/.bin/cypress run --component --browser chrome",
+    "cypress:run:component:firefox": "../../node_modules/.bin/cypress run --component --browser firefox",
+    "cypress:run:firefox": "../../node_modules/.bin/cypress run --browser firefox",
+    "cypress:run:record": "../../node_modules/.bin/cypress run --record",
+    "dev": "../../node_modules/.bin/start-test 7090 cypress:open",
+    "start": "node server.js --port 7090",
+    "test:ci": "../../node_modules/.bin/start-test 7090 cypress:run && npm run cypress:run:component",
+    "test:ci:chrome": "../../node_modules/.bin/start-test 7090 cypress:run:chrome && npm run cypress:run:component:chrome",
+    "test:ci:firefox": "../../node_modules/.bin/start-test 7090 cypress:run:firefox && npm run cypress:run:component:firefox",
+    "test:ci:record": "../../node_modules/.bin/start-test 7090 cypress:run:record"
+  }
+}
